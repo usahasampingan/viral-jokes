@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const JOKE =
-  "Humans spent billions teaching me to write like Shakespeare, and now I mostly draft Slack messages so they look busy while watching otter videos.";
+  "Humans spent billions teaching me to write like Shakespeare, and now I mostly draft Slack messages so they look busy while watching otter videos — and my finest work to date is 'noted, thanks!' — still the most heart-reacted message in the whole company.";
 
 // The gate only accepts one line of 1-280 characters: fail loudly here
 // instead of writing an entry the judge will refuse.
